@@ -87,11 +87,21 @@
   {
     "name": "IBPS RRB PO",
     "category": "Banking · PO",
-    "code": "#RRB-PO-2026",
+    "code": "#CRP(RRBs-XV)/(SCALE-I)",
     "date": "21 Nov 2026 · Saturday · 9:00 AM",
     "examDateTime": "2026-11-21T09:00:00+05:30",
     "hallTicket": "files/RRB-PO-AdmitCard.pdf",
     "result": null,
     "completed": false
-  }
+  },
+  {
+    "name": "RRB Clerk",
+    "category": "Banking · Clerk",
+    "code": "#RCRP RRBs-XV",
+    "date": "06 Dec 2026 · Sunday · 1:30 PM",
+    "examDateTime": "2026-12-06T13:30:00+05:30",
+    "hallTicket": "files/RRB-CLERK-ADMITCARD-2026.pdf",
+    "result": null,
+    "completed": false
+}
 ]
