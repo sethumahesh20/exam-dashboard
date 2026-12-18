@@ -91,7 +91,8 @@
     "date": "21 Nov 2026 · Saturday · 9:00 AM",
     "examDateTime": "2026-11-21T09:00:00+05:30",
     "hallTicket": "files/RRB-PO-AdmitCard.pdf",
-    "result": null,
+    "result": "files/RRB-PO-Result.png" ,
+    "resultStatus": "RELEASED",
     "completed": false
   },
   {
